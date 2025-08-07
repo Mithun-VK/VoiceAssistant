@@ -1,0 +1,10 @@
+{
+  "open notepad": "notepad.exe",
+  "open calculator": "calc.exe",
+  "open chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "open vs code": "C:\\Users\\Mithun\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+  "open whatsapp": "C:\\Users\\Mithun\\AppData\\Local\\WhatsApp\\WhatsApp.exe",
+  "close notepad": "notepad.exe",
+  "open mail" : "https://mail.google.com/mail/u/0/#inbox",
+  "LinkedIn": "https://www.linkedin.com/feed/"
+}
